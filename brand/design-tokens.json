@@ -1,0 +1,200 @@
+{
+  "brand": {
+    "name": "Benjamin Gás & Água",
+    "slogan": "Entrega rápida. Confiança de família.",
+    "location": "Camboriú, SC",
+    "version": "1.0.0"
+  },
+
+  "color": {
+    "brand": {
+      "navy": { "value": "#0E3A5B", "role": "Institucional, headers, footer, fundo escuro premium" },
+      "blue": { "value": "#0057B8", "role": "Primária de marca — logo, links, elementos de identidade" },
+      "orange": { "value": "#F58220", "role": "Destaque secundário — promoções, badges, ícone chama" },
+      "yellow": { "value": "#FDB913", "role": "Acento pontual — alertas positivos, selos, urgência leve" },
+      "gray": { "value": "#4D4D4D", "role": "Texto secundário, ícones neutros" },
+      "white": { "value": "#FFFFFF", "role": "Fundo base, texto sobre cor escura" }
+    },
+    "action": {
+      "whatsapp": {
+        "value": "#25D366",
+        "hover": "#1EBE57",
+        "role": "ÚNICA cor para CTA de conversão (botão WhatsApp/pedido). Fora da paleta institucional — usar apenas em botões de ação, nunca em elementos decorativos ou de marca."
+      }
+    },
+    "semantic": {
+      "success": "#25D366",
+      "warning": "#FDB913",
+      "error": "#D64545",
+      "info": "#0057B8"
+    },
+    "neutral": {
+      "text-primary": "#0E3A5B",
+      "text-secondary": "#4D4D4D",
+      "text-muted": "#8A8A8A",
+      "text-on-dark": "#FFFFFF",
+      "border": "#E5E7EA",
+      "surface": "#FFFFFF",
+      "surface-alt": "#F7F9FB",
+      "surface-dark": "#0E3A5B"
+    }
+  },
+
+  "typography": {
+    "families": {
+      "heading": "Montserrat ExtraBold",
+      "subheading": "Poppins SemiBold",
+      "body": "Inter"
+    },
+    "webfonts": {
+      "heading": "https://fonts.google.com/specimen/Montserrat (weight 800)",
+      "subheading": "https://fonts.google.com/specimen/Poppins (weight 600)",
+      "body": "https://fonts.google.com/specimen/Inter (weight 400/500)"
+    },
+    "scale": {
+      "display": { "size": "56px", "lineHeight": "1.05", "weight": 800, "family": "heading", "letterSpacing": "-0.02em" },
+      "h1": { "size": "40px", "lineHeight": "1.1", "weight": 800, "family": "heading", "letterSpacing": "-0.01em" },
+      "h2": { "size": "32px", "lineHeight": "1.15", "weight": 800, "family": "heading" },
+      "h3": { "size": "24px", "lineHeight": "1.2", "weight": 600, "family": "subheading" },
+      "h4": { "size": "20px", "lineHeight": "1.25", "weight": 600, "family": "subheading" },
+      "body-lg": { "size": "18px", "lineHeight": "1.6", "weight": 400, "family": "body" },
+      "body": { "size": "16px", "lineHeight": "1.6", "weight": 400, "family": "body" },
+      "body-sm": { "size": "14px", "lineHeight": "1.5", "weight": 400, "family": "body" },
+      "caption": { "size": "12px", "lineHeight": "1.4", "weight": 500, "family": "body", "letterSpacing": "0.02em", "transform": "uppercase" },
+      "button": { "size": "16px", "lineHeight": "1", "weight": 600, "family": "subheading" }
+    },
+    "responsive": {
+      "note": "Mobile-first: reduzir display/h1/h2 em ~25% abaixo de 768px",
+      "mobile": {
+        "display": "36px",
+        "h1": "30px",
+        "h2": "24px"
+      }
+    }
+  },
+
+  "spacing": {
+    "unit": "4px base",
+    "scale": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px",
+      "3xl": "64px",
+      "4xl": "96px",
+      "5xl": "128px"
+    }
+  },
+
+  "grid": {
+    "columns": 12,
+    "gutter": "24px",
+    "margin": {
+      "mobile": "16px",
+      "tablet": "32px",
+      "desktop": "64px"
+    },
+    "maxWidth": "1280px",
+    "breakpoints": {
+      "mobile": "0-767px",
+      "tablet": "768-1023px",
+      "desktop": "1024-1439px",
+      "wide": "1440px+"
+    }
+  },
+
+  "radius": {
+    "sm": "6px",
+    "md": "12px",
+    "lg": "20px",
+    "pill": "999px",
+    "note": "Cards e imagens: md/lg. Botões: pill (padrão premium/moderno, alinhado a Uber/iFood). Inputs: sm."
+  },
+
+  "shadow": {
+    "sm": "0 1px 2px rgba(14,58,91,0.06)",
+    "md": "0 4px 12px rgba(14,58,91,0.10)",
+    "lg": "0 12px 32px rgba(14,58,91,0.14)",
+    "cta": "0 8px 20px rgba(37,211,102,0.35)",
+    "note": "Sombras sempre com base na navy (#0E3A5B), nunca preto puro — mantém coerência de marca."
+  },
+
+  "components": {
+    "button": {
+      "primary-cta": {
+        "background": "color.action.whatsapp",
+        "backgroundHover": "color.action.whatsapp.hover",
+        "text": "#FFFFFF",
+        "radius": "radius.pill",
+        "padding": "16px 32px",
+        "shadow": "shadow.cta",
+        "typography": "typography.scale.button",
+        "usage": "Único botão que leva à conversão (Pedir no WhatsApp). Sempre com ícone WhatsApp."
+      },
+      "secondary": {
+        "background": "transparent",
+        "border": "2px solid color.brand.blue",
+        "text": "color.brand.blue",
+        "radius": "radius.pill",
+        "padding": "14px 30px",
+        "usage": "Ações secundárias: Ver produtos, Saiba mais"
+      },
+      "ghost-dark": {
+        "background": "transparent",
+        "border": "1px solid rgba(255,255,255,0.4)",
+        "text": "#FFFFFF",
+        "radius": "radius.pill",
+        "usage": "Sobre fundo navy/hero escuro"
+      }
+    },
+    "card": {
+      "product": {
+        "background": "color.neutral.surface",
+        "radius": "radius.lg",
+        "shadow": "shadow.md",
+        "padding": "spacing.lg",
+        "border": "1px solid color.neutral.border"
+      },
+      "testimonial": {
+        "background": "color.neutral.surface-alt",
+        "radius": "radius.md",
+        "padding": "spacing.lg"
+      }
+    },
+    "badge": {
+      "promo": {
+        "background": "color.brand.orange",
+        "text": "#FFFFFF",
+        "radius": "radius.pill",
+        "padding": "6px 14px",
+        "typography": "typography.scale.caption"
+      }
+    },
+    "iconography": {
+      "style": "linear, stroke 1.5-2px, cantos levemente arredondados",
+      "size": { "sm": "20px", "md": "24px", "lg": "32px" },
+      "primary-set": ["gás (chama)", "água (gota)", "entrega (caminhão)", "confiança (escudo/check)", "whatsapp", "pix", "relógio (rapidez)"]
+    }
+  },
+
+  "motion": {
+    "duration": { "fast": "150ms", "base": "250ms", "slow": "400ms" },
+    "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "note": "Hover em botões e cards: scale 1.02 + shadow aumenta. Sem animações exageradas — sofisticação, não gamificação."
+  },
+
+  "logo": {
+    "symbol": "Letra 'B' construída com chama (laranja/amarelo) + gota d'água (azul)",
+    "minSize": { "digital": "32px altura", "print": "20mm altura" },
+    "clearSpace": "Espaço de proteção = altura do símbolo 'B' em todos os lados",
+    "variants": ["principal (colorido, fundo claro)", "negativa (branca, fundo navy/escuro)", "monocromática (navy)", "símbolo isolado (favicon/app)"],
+    "donts": [
+      "Não distorcer proporção",
+      "Não aplicar sobre fundos com baixo contraste",
+      "Não recolorir fora da paleta",
+      "Não adicionar sombras/efeitos 3D ao símbolo"
+    ]
+  }
+}
