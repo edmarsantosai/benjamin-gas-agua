@@ -7,12 +7,13 @@ Distribuidora de gás e água em Camboriú/SC. Marca familiar, moderna, confiáv
 
 | Entregável | Status | Local |
 |---|---|---|
-| Design Tokens | ✅ v1.0 | `brand/design-tokens.json` |
-| Guia do Design System | ✅ v1.0 | `brand/design-system-guia.md` |
-| Prompt Brand Book (10pg) | ✅ pronto p/ uso | `prompts/claude-design-brandbook.md` |
-| Brand Book PDF | ⏳ gerar no Claude Design | `brand/brand-book.pdf` |
-| Landing Page | ⏳ pendente | `landing-page/` |
-| Templates redes sociais | ⏳ pendente | `prompts/posts-instagram.md` |
+| Design System (tokens + guia) | ✅ v1.0 | `brand/` |
+| Copy Instagram/Facebook (10-12 posts) | ✅ v1.0 | `prompts/copy-instagram-facebook.md` |
+| Google Business Profile (config completa) | ✅ v1.0 | `prompts/google-business-profile.md` |
+| Scripts + Storyboards (3 vídeos 15-30s) | ✅ v1.0 | `prompts/scripts-storyboards-videos-animados.md` |
+| Escopo Final (Documento Executivo) | ✅ v1.0 | `docs/escopo-final-entrega.md` |
+| Visuais dos posts (10-12 imagens) | ⏳ você gera | Claude Design ou Canva |
+| 3 Vídeos Animados (MP4 final) | ⏳ você produz | CapCut ou After Effects |
 
 ## Estrutura
 
